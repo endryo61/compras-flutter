@@ -23,7 +23,7 @@ abstract final class Identidade {
 
   // TODO: troque pelo seu nome completo e sua matrícula reais.
   static const integrantes = [
-    Integrante(nome: 'Endryo Matos dos Santos', matricula: '242016600031'),
+    Integrante(nome: 'nome', matricula: '000000000'),
   ];
 
   /// Cor semente do tema (Aula 9): o Material 3 deriva a paleta a partir dela.
